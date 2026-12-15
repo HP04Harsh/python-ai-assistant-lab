@@ -1,0 +1,1 @@
+MySQL is a relational database management system. It uses SQL to store and manage data in tables.
